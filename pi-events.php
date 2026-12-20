@@ -134,3 +134,4 @@ function pib_events_styles() {
     </style>';
 }
 add_action( 'wp_head', 'pib_events_styles' );
+require_once plugin_dir_path( __FILE__ ) . 'pi-awards.php';
